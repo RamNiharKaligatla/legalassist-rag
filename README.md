@@ -1,27 +1,30 @@
 # LegalAssist
 
-## Overview
+AI-powered legal document assistant built using Retrieval-Augmented Generation (RAG).
 
-LegalAssist is a Retrieval-Augmented Generation (RAG) system that allows users to upload legal documents and query them using natural language
+LegalAssist allows users to upload legal PDFs and ask questions in natural language. The system retrieves the most relevant sections from the uploaded documents using semantic search and generates grounded answers using Llama3.
 
 ## Features
 
-- PDF Upload
-- Automatic Chunking
-- Semantic Search
-- ChromaDB Vector Storage
-- Llama3-based Answer Generation
-- Source Attribution
+- Upload legal PDF documents
+- Automatic text extraction and chunking
+- Semantic search using SentenceTransformers
+- ChromaDB vector database for retrieval
+- Grounded answer generation using Llama3
+- Source attribution with document and chunk information
+- FastAPI backend and React frontend
 
 ## Tech Stack
 
 Frontend:
 
 - React
+- Javascript
 
 Backend:
 
 - FastAPI
+- Python
 
 AI:
 
@@ -31,10 +34,12 @@ AI:
 
 ## How it works
 
-1. Upload PDF
-2. Extract Text
-3. Split into Chunks
-4. Generate Embeddings
-5. Store in ChromaDB
-6. Retrieve Relevant Chunks
-7. Generate grounded response
+1. User uploads a legal PDF.
+2. The document is split into smaller chunks.
+3. Each chunk is converted into a vector embedding.
+4. Embeddings are stored in ChromaDB
+5. User asks a question.
+6. The query is embedded and matched against stored vectors.
+7. Relevant chunks are retrieved.
+8. Llama3 generates an answer using only the retrieved context.
+9. Sources are displayed alongside the answer.
