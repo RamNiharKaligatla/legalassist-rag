@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Chroma
+chroma_db/
+
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Vite
+dist/
+
+# VS Code
+.vscode/
